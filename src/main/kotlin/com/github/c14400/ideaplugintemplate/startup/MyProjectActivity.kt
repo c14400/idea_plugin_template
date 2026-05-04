@@ -1,4 +1,4 @@
-package org.jetbrains.plugins.template.startup
+package com.github.c14400.ideaplugintemplate.startup
 
 import com.intellij.openapi.diagnostic.thisLogger
 import com.intellij.openapi.project.Project
